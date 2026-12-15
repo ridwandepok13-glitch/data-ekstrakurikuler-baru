@@ -92,6 +92,7 @@
         <h2>Admin Panel</h2>
 
         <a href="{{ route('admin.dashboard') }}">Dashboard</a>
+        <a href="{{ route('home') }}">Halaman Utama</a>
         <a href="{{ route('admin.kegiatan.index') }}">Data Kegiatan</a>
 
         <form action="{{ route('admin.logout') }}" method="POST">
